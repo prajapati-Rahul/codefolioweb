@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1044" height="22" viewBox="0 0 1044 22">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_720" data-name="Rectangle 720" width="1044" height="22" transform="translate(0 1508)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_2" data-name="Mask Group 2" transform="translate(0 -1508)" clip-path="url(#clip-path)">
+    <line id="Line_4" data-name="Line 4" x2="1107" transform="translate(-63.5 1513.5)" fill="none" stroke="#707070" stroke-width="1" opacity="0.3"/>
+    <line id="Line_5" data-name="Line 5" x2="1107" transform="translate(-135.5 1523.5)" fill="none" stroke="#707070" stroke-width="1" opacity="0.3"/>
+  </g>
+</svg>

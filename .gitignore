@@ -1,0 +1,29 @@
+# CodeIgniter 4 Basic .gitignore
+
+# Environment
+.env
+/ci4/
+
+# Writable dir (logs, cache, sessions)
+/writable/
+
+# Composer
+/vendor/
+# Composer lock file (optional — include if you want exact version tracking)
+composer.lock
+
+# PHPUnit
+.phpunit.result.cache
+
+# Optional: User uploads (if using /public/uploads/)
+/public/uploads/
+
+# PHPUnit config (if you’re not using it)
+phpunit.xml
+phpunit.xml.dist
+
+# Logs or temp files
+*.log
+*.bak
+*.tmp
+*.swp

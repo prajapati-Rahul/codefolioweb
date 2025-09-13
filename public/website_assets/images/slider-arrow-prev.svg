@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.0, SVG Export Plug-In  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" [
+	<!ENTITY ns_flows "http://ns.adobe.com/Flows/1.0/">
+]>
+<svg version="1.1"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
+	 x="0px" y="0px" width="30px" height="21px" viewBox="0 0 30 21" enable-background="new 0 0 30 21" xml:space="preserve">
+<defs>
+</defs>
+<path id="down_1_" fill="#3C3C3C" d="M6.677,9.196h21.418c0.847,0,1.532,0.686,1.532,1.532c0,0.847-0.686,1.532-1.532,1.532H6.677
+	l-1.531-1.532L6.677,9.196z M0.449,11.811l9.195,9.195c0.599,0.599,1.568,0.599,2.168,0c0.598-0.599,0.598-1.568,0-2.167
+	l-8.111-8.111l8.111-8.112c0.598-0.598,0.598-1.568-0.001-2.167S10.242-0.15,9.644,0.45L0.449,9.644
+	C-0.15,10.243-0.149,11.212,0.449,11.811L0.449,11.811z"/>
+</svg>
